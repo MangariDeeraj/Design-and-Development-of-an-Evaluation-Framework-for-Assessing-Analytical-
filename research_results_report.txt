@@ -1,0 +1,45 @@
+AI RESEARCH ASSISTANT EVALUATION FRAMEWORK
+PRELIMINARY EXPERIMENTAL RESULTS REPORT
+=======================================================
+Generated: 2026-10-11 20:28:25
+
+Purpose
+-------
+This report summarizes preliminary experiments examining criterion differentiation, repeatability, and the ability to distinguish answers of different analytical quality.
+
+1. Criterion Independence Experiment
+====================================
+reasoning_strong_evidence_weak: 20/40 (50.00%), mean criterion score 2.50/5
+evidence_strong_comparison_weak: 25/40 (62.50%), mean criterion score 3.12/5
+summary_strong_critical_analysis_weak: 25/40 (62.50%), mean criterion score 3.12/5
+research_gap_strong: 27/40 (67.50%), mean criterion score 3.38/5
+
+2. Repeatability Experiment
+===========================
+Number of runs: 5
+Mean percentage: 78.50%
+Population standard deviation: 3.39
+Score range: 10.00 percentage points
+
+Run results:
+Run 1: 85.00%
+Run 2: 75.00%
+Run 3: 77.50%
+Run 4: 77.50%
+Run 5: 77.50%
+
+3. Answer Quality Experiment
+============================
+weak: mean=22.50%, population SD=0.00, runs=3
+moderate: mean=39.17%, population SD=1.18, runs=3
+strong: mean=84.17%, population SD=3.12, runs=3
+
+Observed ordering: weak < moderate < strong.
+
+4. Interpretation and Limitations
+=================================
+These results are preliminary and depend on the supplied CSV files. A single evaluator may exhibit judgment variation across runs. Criterion differentiation does not establish that the rubric is valid or that scores are accurate. Human evaluation, a larger test set, and additional repeated runs are needed. Missing CSV files are reported as unavailable rather than treated as successful experiments.
+
+5. Conclusion
+=============
+The experiments provide initial evidence about how the framework scores answers, distinguishes analytical dimensions, and repeats judgments. Further validation is required before making strong claims about reliability or analytical-depth measurement.
